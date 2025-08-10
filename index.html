@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passômetro Digital - A Solução para Gestão de Plantão</title>
+    
+    <!-- Importa o Tailwind CSS para estilização moderna e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Importa a fonte Inter do Google Fonts para uma tipografia limpa e profissional -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Estilos personalizados para complementar o Tailwind */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth; /* Adiciona rolagem suave */
+        }
+        /* Efeito de gradiente para o fundo da seção principal */
+        .hero-gradient {
+            background: linear-gradient(135deg, #f5f7fa, #e0e8f0);
+        }
+        /* Animação suave para o surgimento de elementos */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* Adiciona um delay na animação para criar um efeito escalonado */
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.4s; }
+        .delay-3 { animation-delay: 0.6s; }
+    </style>
+</head>
+<body class="bg-white text-slate-800">
+
+    <!-- Cabeçalho da Página -->
+    <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-50 border-b border-slate-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-slate-900">
+                Passômetro<span class="text-blue-600">.</span>Digital
+            </div>
+            <a href="#contato" class="bg-blue-600 text-white px-5 py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                Solicitar Suporte
+            </a>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) - **ATUALIZADO** para ocupar a tela inteira -->
+    <section class="hero-gradient min-h-screen flex flex-col items-center justify-center text-center p-6">
+        <div class="container mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 leading-tight fade-in-up">
+                A passagem de plantão da sua unidade é <span class="text-blue-600">segura e auditável?</span>
+            </h1>
+            <p class="mt-6 max-w-3xl mx-auto text-lg text-slate-600 fade-in-up delay-1">
+                Elimine os riscos do papel, modernize a comunicação e ganhe total controle sobre o fluxo de pacientes. O Passômetro Digital é a solução definitiva para UPAs, Santas Casas e unidades hospitalares.
+            </p>
+            <!-- **NOVO** Botão "enorme" para o link do Gamma -->
+            <div class="mt-10 fade-in-up delay-2">
+                <a href="https://passometro-digital-en6ib5r.gamma.site/" target="_blank" rel="noopener noreferrer" class="inline-block bg-blue-600 text-white px-10 py-5 rounded-lg font-bold text-xl hover:bg-blue-700 transition-transform hover:scale-105 shadow-lg">
+                    Acessar a Apresentação Completa
+                </a>
+            </div>
+        </div>
+        <!-- **NOVO** Ícone de rolagem para indicar que há mais conteúdo abaixo -->
+        <div class="absolute bottom-10 animate-bounce">
+             <svg class="w-8 h-8 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </section>
+
+    <!-- Seção de Benefícios -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Menos Burocracia. Mais Cuidado.</h2>
+                <p class="mt-4 text-slate-600">O Passômetro Digital foi projetado para resolver os problemas crônicos da gestão de plantão, transformando a eficiência da sua equipe.</p>
+            </div>
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card de Benefício 1 -->
+                <div class="bg-slate-50 p-8 rounded-xl border border-slate-200 fade-in-up">
+                    <div class="text-blue-600">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="mt-4 text-xl font-bold text-slate-900">Segurança do Paciente</h3>
+                    <p class="mt-2 text-slate-600">Elimine o risco de informações perdidas ou ilegíveis. Cada detalhe da pendência é registrado de forma digital, segura e permanente.</p>
+                </div>
+                <!-- Card de Benefício 2 -->
+                <div class="bg-slate-50 p-8 rounded-xl border border-slate-200 fade-in-up delay-1">
+                    <div class="text-blue-600">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="mt-4 text-xl font-bold text-slate-900">Eficiência em Tempo Real</h3>
+                    <p class="mt-2 text-slate-600">Qualquer atualização feita por um médico é refletida instantaneamente para toda a equipe, em qualquer dispositivo. A comunicação é fluida e imediata.</p>
+                </div>
+                <!-- Card de Benefício 3 -->
+                <div class="bg-slate-50 p-8 rounded-xl border border-slate-200 fade-in-up delay-2">
+                    <div class="text-blue-600">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V7a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    </div>
+                    <h3 class="mt-4 text-xl font-bold text-slate-900">Auditoria e Gestão por Dados</h3>
+                    <p class="mt-2 text-slate-600">Exporte relatórios completos em Excel por consultório. Tenha uma trilha de auditoria clara e tome decisões baseadas em dados concretos sobre o fluxo da sua unidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Seção de Como Funciona -->
+    <section class="py-16 md:py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900">Um Fluxo de Trabalho Simples e Poderoso</h2>
+                <p class="mt-4 text-slate-600">Desenvolvemos uma ferramenta que se adapta à rotina médica, não o contrário.</p>
+            </div>
+            <div class="mt-16 space-y-12">
+                <!-- Passo 1 -->
+                <div class="flex flex-col md:flex-row items-center gap-8 fade-in-up">
+                    <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold flex-shrink-0">1</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900">Acesso Seguro e Focado</h3>
+                        <p class="mt-1 text-slate-600">Cada médico acessa o sistema com seu login e seleciona o consultório de sua responsabilidade, visualizando apenas as pendências que importam para o seu turno.</p>
+                    </div>
+                </div>
+                <!-- Passo 2 -->
+                <div class="flex flex-col md:flex-row items-center gap-8 fade-in-up">
+                    <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold flex-shrink-0">2</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900">Criação e Gestão de Pendências</h3>
+                        <p class="mt-1 text-slate-600">Registre novas pendências com todos os detalhes necessários ou assuma a responsabilidade por um caso deixado pela equipe anterior com um único clique. Tudo é registrado e sincronizado.</p>
+                    </div>
+                </div>
+                <!-- Passo 3 -->
+                <div class="flex flex-col md:flex-row items-center gap-8 fade-in-up">
+                    <div class="bg-blue-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold flex-shrink-0">3</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900">Exportação e Prestação de Contas</h3>
+                        <p class="mt-1 text-slate-600">Ao final do turno, ou a qualquer momento, gere um relatório completo em Excel do seu consultório. Tenha um backup seguro e um documento profissional para auditoria e análise.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contato e Suporte (CTA) -->
+    <section id="contato" class="py-20 md:py-32 hero-gradient">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 fade-in-up">Pronto para Modernizar sua Unidade?</h2>
+            <p class="mt-4 max-w-2xl mx-auto text-slate-600 fade-in-up delay-1">
+                O Passômetro Digital é uma solução de fácil implementação e alto impacto. Entre em contato para uma demonstração ou para solicitar suporte técnico.
+            </p>
+            <div class="mt-8 fade-in-up delay-2">
+                <a href="https://wa.me/5535999706921" target="_blank" class="inline-flex items-center justify-center gap-3 bg-green-500 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-600 transition-transform hover:scale-105">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.886-.001 2.269.654 4.288 1.902 6.043l-1.485 5.428 5.571-1.467z"/></svg>
+                    Solicitar Suporte via WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-slate-900 text-slate-400 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Passômetro Digital. Todos os direitos reservados.</p>
+            <p class="mt-2">
+                Uma solução da 
+                <a href="https://joaomarcossspereira.github.io/landingpageJMANALYTICS/" target="_blank" rel="noopener noreferrer" class="font-semibold text-white hover:underline">
+                    JM Analytics
+                </a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
